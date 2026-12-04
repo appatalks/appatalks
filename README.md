@@ -83,6 +83,7 @@ Image credit: <a href="https://svs.gsfc.nasa.gov/13831" target="_blank">NASA’s
 <img src="https://github.com/appatalks/appatalks/assets/4163156/ca19f0fb-2586-46ca-86f4-fc51a85aa4fb" width="70">
 
 <br>
+<img src="assets/badge-pro.svg" alt="Microsoft Pro Badge" width="65">
 <img src="https://github.com/appatalks/appatalks/assets/4163156/2ab2b0f7-b698-4c06-85cc-e78b05c582b3" width="65">
 <img src="https://github.com/appatalks/appatalks/assets/4163156/0c25c622-867c-4646-ac5c-90fb3d0da154" width="65">
 <img src="https://github.com/appatalks/appatalks/assets/4163156/f9ac9934-2933-49c1-bb70-6335915e46a0" width="65">
